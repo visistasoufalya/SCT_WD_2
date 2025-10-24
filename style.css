@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  padding: 30px 40px;
+  text-align: center;
+  width: 320px;
+}
+
+h1 {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.time-display {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #222;
+  letter-spacing: 1px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+button {
+  flex: 1;
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.start { background-color: #28a745; }
+.pause { background-color: #ffc107; color: #333; }
+.reset { background-color: #dc3545; }
+.lap { background-color: #007bff; }
+
+.laps {
+  max-height: 150px;
+  overflow-y: auto;
+  text-align: left;
+  margin-top: 10px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
+
+.lap-item {
+  font-size: 0.9rem;
+  padding: 5px 0;
+  border-bottom: 1px dashed #ccc;
+}
